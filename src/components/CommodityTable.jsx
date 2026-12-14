@@ -18,6 +18,7 @@ const UNIT_MULTIPLIER = {
   OZ: 31.103,
 };
 
+
 const CommodityTable = ({ title, items }) => {
   const { goldData, silverData } = useSpotRate();
 
